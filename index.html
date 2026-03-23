@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IA CAFE</title>
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <style>
+    /* ===== NAVBAR ===== */
+    .navbar-brand {
+      font-size: 1.5rem;
+      font-weight: bold;
+      letter-spacing: 3px;
+      color: #3e2a13 !important;
+    }
+    .nav-link { color: #333 !important; }
+    .btn-reservation {
+      background-color: #d4a843;
+      color: #fff !important;
+      font-weight: bold;
+      padding: 6px 16px;
+      border-radius: 4px;
+    }
+    .btn-reservation:hover { background-color: #b8912f; }
+
+    /* ===== CAROUSEL ===== */
+    #mainCarousel { margin-top: 0; }
+
+    .carousel-item { height: 400px; }
+
+    /* ★ Assignment 10 – Task 1: Changed 3 carousel background images ★ */
+    .carousel-image-1 {
+      background-image: url('https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=1400&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+    .carousel-image-2 {
+      background-image: url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1400&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+    .carousel-image-3 {
+      background-image: url('https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1400&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+
+    /* Dark overlay on slides */
+    .carousel-item::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.45);
+    }
+    .carousel-caption { z-index: 10; }
+
+    /* ★ Assignment 10 – Task 3: Style .carousel-caption h1 ★ */
+    .carousel-caption h1 {
+      color: white;
+      font-weight: bold;
+      font-size: 40px;
+    }
+
+    /* ===== MENU SECTION ===== */
+    .menu-section { padding: 40px 0; }
+    .menu-section h2 {
+      font-family: Georgia, serif;
+      font-weight: 400;
+      margin-bottom: 24px;
+    }
+    .menu-img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 4px;
+      transition: transform 0.3s;
+    }
+    .menu-img:hover { transform: scale(1.04); }
+    .menu-item { position: relative; text-align: center; }
+    .menu-label { font-size: 13px; margin-top: 8px; }
+    .badge-new {
+      position: absolute;
+      top: 8px; left: 8px;
+      background: #e03a3a;
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 3px;
+    }
+
+    /* ===== INFO PANEL ===== */
+    .info-panel {
+      background: #f9f4ef;
+      border: 1px solid #e8ddd0;
+      border-radius: 6px;
+      padding: 18px 16px;
+    }
+    .info-panel h5 {
+      font-family: Georgia, serif;
+      font-weight: 400;
+      text-align: center;
+      margin-bottom: 16px;
+    }
+    .info-item { border-bottom: 1px solid #e8ddd0; padding: 9px 0; }
+    .info-item:last-child { border-bottom: none; }
+    .info-date { font-size: 12px; font-weight: 700; color: #3e2a13; }
+    .info-desc { font-size: 11px; color: #888; }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #3e2a13;
+      color: #ccc;
+      font-size: 12px;
+      padding: 16px 32px;
+    }
+    footer a { color: #ccc; text-decoration: none; margin-left: 16px; }
+    footer a:hover { color: #fff; }
+  </style>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg bg-white shadow-sm px-4">
+  <a class="navbar-brand" href="#">IA CAFE</a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+    <ul class="navbar-nav align-items-center gap-3">
+      <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Menu</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Gallery</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Access</a></li>
+      <li class="nav-item"><a class="nav-link btn-reservation" href="#">RESERVATION</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ===== CAROUSEL ===== -->
+<div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+
+    <!-- Slide 1 -->
+    <div class="carousel-item active carousel-image-1">
+      <div class="carousel-caption d-flex align-items-center justify-content-center h-100">
+        <!-- ★ Task 3 applied: h1 is white, bold, 40px via CSS above ★ -->
+        <h1>COFFEE DRINKERS MAKE BETTER LOVERS</h1>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="carousel-item carousel-image-2">
+      <div class="carousel-caption d-flex align-items-center justify-content-center h-100">
+        <h1>A MOMENT OF PEACE IN EVERY CUP</h1>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="carousel-item carousel-image-3">
+      <div class="carousel-caption d-flex align-items-center justify-content-center h-100">
+        <h1>CRAFTED WITH PASSION AND CARE</h1>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Controls -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+<!-- ===== MENU + INFO ===== -->
+<div class="container menu-section">
+  <div class="row">
+
+    <!-- Menu Grid -->
+    <div class="col-lg-8">
+      <h2 class="text-center">Menu</h2>
+      <div class="row g-3">
+
+        <!-- ★ Assignment 10 – Task 2: Changed all 6 menu images ★ -->
+
+        <!-- Row 1 -->
+        <div class="col-4">
+          <div class="menu-item">
+            <span class="badge-new">NEW</span>
+            <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&q=80"
+                 alt="Herbal Tea" class="menu-img"/>
+            <p class="menu-label">Herbal Tea</p>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&q=80"
+                 alt="Today's Coffee" class="menu-img"/>
+            <p class="menu-label">Today's Coffee</p>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&q=80"
+                 alt="Cappuccino" class="menu-img"/>
+            <p class="menu-label">Cappuccino</p>
+          </div>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="col-4">
+          <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&q=80"
+                 alt="Organic Bread" class="menu-img"/>
+            <p class="menu-label">Organic Bread</p>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="menu-item">
+            <span class="badge-new">NEW</span>
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&q=80"
+                 alt="Fruit Yogurt" class="menu-img"/>
+            <p class="menu-label">Fruit Yogurt</p>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400&q=80"
+                 alt="Takeout" class="menu-img"/>
+            <p class="menu-label">Takeout</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Info Panel -->
+    <div class="col-lg-4">
+      <div class="info-panel mt-5">
+        <h5>Information</h5>
+        <div class="info-item"><div class="info-date">20XX.01.01</div><div class="info-desc">Sample information text</div></div>
+        <div class="info-item"><div class="info-date">20XX.01.01</div><div class="info-desc">Sample information text</div></div>
+        <div class="info-item"><div class="info-date">20XX.01.01</div><div class="info-desc">Sample information text</div></div>
+        <div class="info-item"><div class="info-date">20XX.01.01</div><div class="info-desc">Sample information text</div></div>
+        <div class="info-item"><div class="info-date">20XX.01.01</div><div class="info-desc">Sample information text</div></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<!--
+  ★ Assignment 10 – Task 4:
+     Change "20XX © IA Cafe" → your student ID + name
+     Example: 6512345678 นาย สมชาย ใจดี
+-->
+<footer class="d-flex justify-content-between align-items-center">
+  <span>68072757 © Piyabud phrmlert</span>
+  <div>
+    <a href="#">Access</a>
+    <a href="#">Contact</a>
+    <a href="#">Company Profile</a>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
